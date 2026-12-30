@@ -1,0 +1,165 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 5433 >>
+stream
+0.051 0.478 0.373 rg 0 822 595 20 re f
+0.051 0.478 0.373 rg BT /F2 20 Tf 48 790 Td (TripPilot AI - Project URLs & Working Guide) Tj ET
+0.39 0.45 0.55 rg BT /F1 10 Tf 48 766 Td (Complete reference for GitHub, Vercel, Streamlit, Local Dev, APIs, and Google Play Store) Tj ET
+0.88 0.91 0.94 RG 0.8 w 48 754 m 547 754 l S
+0.06 0.09 0.16 rg BT /F2 13 Tf 48 732 Td (1. Key Project URLs) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 714 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 714 Td (GitHub Repository: https://github.com/HemanthKuttuboyina/Trippilot-ai) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 699 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 699 Td (Vercel Live App: https://trippilot-ai.vercel.app/  \(replace with your exact Vercel domain if different\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 684 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 684 Td (Vercel Privacy Policy: https://trippilot-ai.vercel.app/privacy) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 669 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 669 Td (Vercel API Health Check: https://trippilot-ai.vercel.app/health) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 654 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 654 Td (Vercel Swagger API Docs: https://trippilot-ai.vercel.app/docs) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 639 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 639 Td (Streamlit Community Cloud: https://share.streamlit.io/  \(deploy streamlit_app.py from main branch\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 624 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 624 Td (Local Python App \(Streamlit\): http://localhost:8501) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 609 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 609 Td (Local FastAPI / Mobile PWA: http://localhost:8000  \(Phone on same Wi-Fi: http://192.168.1.27:8000\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 594 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 594 Td (PWABuilder: https://www.pwabuilder.com/) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 579 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 579 Td (Google Play Console: https://play.google.com/console/) Tj ET
+0.88 0.91 0.94 RG 0.8 w 48 570 m 547 570 l S
+0.06 0.09 0.16 rg BT /F2 13 Tf 48 548 Td (2. Backend REST API Endpoints) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 530 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 530 Td (GET  /health                     - Server status check) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 515 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 515 Td (GET  /privacy                    - Privacy Policy HTML page \(required for Play Store\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 500 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 500 Td (GET  /manifest.json              - PWA Web App Manifest \(with PNG 192 & 512 icons\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 485 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 485 Td (GET  /sw.js                      - Offline Service Worker) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 470 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 470 Td (GET  /.well-known/assetlinks.json - Android TWA verification file) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 455 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 455 Td (GET  /api/countries              - Supported country routes) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 440 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 440 Td (GET  /api/india/states           - All 28 Indian states + Delhi with coordinates) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 425 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 425 Td (GET  /api/geocode?q=...          - Global city/country search \(OpenStreetMap Nominatim\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 410 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 410 Td (GET  /api/weather?city=...       - Live weather forecast \(Open-Meteo + fallback\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 395 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 395 Td (POST /api/trips/flexible         - Any country & Days/Months/Years route generator) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 380 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 380 Td (POST /api/trips/all-india        - Ordered 29-stop All-India route generator) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 365 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 365 Td (POST /api/trips/generate         - Custom multi-city & flight itinerary generator) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 350 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 350 Td (POST /api/trips/{id}/days/{n}/adjust - Adjust days flexibly at any stop) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 335 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 335 Td (POST /api/trips/{id}/stops       - Add custom activity/stop to any day) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 320 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 320 Td (POST /api/trips/{id}/flights     - Add custom flight leg to a trip) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 305 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 305 Td (POST /api/routes/compare         - Compare Flight, Train, Car, Bike, Cycle & Walk) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 290 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 290 Td (GET  /api/crowds/{place_id}      - Heuristic hourly crowd forecast) Tj ET
+0.45 0.50 0.58 rg BT /F1 8 Tf 48 28 Td (TripPilot AI - Generated Documentation | December 30, 2026) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 5248 >>
+stream
+0.051 0.478 0.373 rg 0 822 595 20 re f
+0.051 0.478 0.373 rg BT /F2 20 Tf 48 790 Td (How TripPilot AI Works) Tj ET
+0.39 0.45 0.55 rg BT /F1 10 Tf 48 766 Td (Architecture, core features, local commands, and Play Store publishing steps) Tj ET
+0.88 0.91 0.94 RG 0.8 w 48 754 m 547 754 l S
+0.06 0.09 0.16 rg BT /F2 13 Tf 48 732 Td (3. Core Features) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 714 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 714 Td (Any Country & Any Duration: Plan for days, months, or years with recommended full-trip length.) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 699 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 699 Td (Shortest-Path Ordering: Nearest Neighbor + 2-opt route ordering from any starting city.) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 684 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 684 Td (Detailed Stop Cards: Shows recommended days, time per day, when to leave, and travel time to next stop.) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 669 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 669 Td (Each Day Plan: Morning, Midday, Afternoon, and Evening schedule inside Stop details.) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 654 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 654 Td (Travel Fallback Advice: Clear backup options if bus or train cannot reach \(flight, ferry, taxi\).) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 639 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 639 Td (56+ Worldwide Adventures: Search any adventure, filter by budget in 10 currencies, view certifications & careers.) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 624 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 624 Td (Custom Editing: Add/remove flights, custom stops, mark stops done, and adjust days \(-1d / +1d\).) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 609 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 609 Td (Mobile Ready: Installable PWA with PNG icons + signed Android App Bundle \(TripPilotAI-release.aab\).) Tj ET
+0.88 0.91 0.94 RG 0.8 w 48 600 m 547 600 l S
+0.06 0.09 0.16 rg BT /F2 13 Tf 48 578 Td (4. Clean Project Structure) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 560 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 560 Td (streamlit_app.py        - 100% Python Streamlit app entry point) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 545 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 545 Td (app_pages/              - home.py, plan_trip.py, adventures.py, my_trip.py) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 530 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 530 Td (trip_engine.py          - Pure-Python engine for routes, weather, and adventures) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 515 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 515 Td (main.py                 - Root Vercel FastAPI entry point) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 500 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 500 Td (backend/app/            - Algorithms, catalogs \(India, countries, 56 adventures\), schemas, services) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 485 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 485 Td (frontend/               - Mobile PWA HTML/CSS/JS, icons, manifest.json, privacy-policy.html) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 470 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 470 Td (android/                - Native Android Gradle project + upload keystore) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 455 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 455 Td (TripPilotAI-release.aab - Signed Android App Bundle \(~2.33 MB\)) Tj ET
+0.88 0.91 0.94 RG 0.8 w 48 446 m 547 446 l S
+0.06 0.09 0.16 rg BT /F2 13 Tf 48 424 Td (5. How to Run Locally) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 406 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 406 Td (Run 100% Python App:  .\\run_app.bat   -> open http://localhost:8501) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 391 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 391 Td (Git push updates:     git add .  |  git commit -m 'update'  |  git push) Tj ET
+0.88 0.91 0.94 RG 0.8 w 48 382 m 547 382 l S
+0.06 0.09 0.16 rg BT /F2 13 Tf 48 360 Td (6. Publish to Google Play Store \(4 Steps\)) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 342 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 342 Td (1. Verify your free Vercel URL works at / and /privacy \(update email in privacy-policy.html\).) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 327 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 327 Td (2. Put your live https:// URL into android/app/src/main/res/values/strings.xml \(start_url\).) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 312 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 312 Td (3. Rebuild TripPilotAI-release.aab via Gradle OR generate .aab at https://www.pwabuilder.com/.) Tj ET
+0.051 0.478 0.373 rg BT /F2 9.5 Tf 50 297 Td (-) Tj ET
+0.12 0.16 0.23 rg BT /F1 9.5 Tf 62 297 Td (4. Upload the .aab to Google Play Console, add Privacy Policy URL & screenshots, and submit.) Tj ET
+0.90 0.96 0.94 rg 48 268 499 22 re f
+0.02 0.37 0.27 rg BT /F2 9 Tf 56 276 Td (IMPORTANT: Keep android/trippilot-upload.jks backed up safely. Never commit .jks or .aab secrets publicly.) Tj ET
+0.45 0.50 0.58 rg BT /F1 8 Tf 48 28 Td (TripPilot AI - Generated Documentation | December 30, 2026) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000005639 00000 n 
+0000005775 00000 n 
+0000011075 00000 n 
+0000011211 00000 n 
+0000011274 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+11323
+%%EOF
