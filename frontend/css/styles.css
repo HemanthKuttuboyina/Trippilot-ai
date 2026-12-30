@@ -126,8 +126,39 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
 .btn-ghost:hover { background: var(--surface-alt); color: var(--ink); }
 
 .main-content {
-  padding: 24px 0 96px;
-  min-height: calc(100vh - 64px);
+  padding: 24px 0 40px;
+  min-height: calc(100vh - 140px);
+}
+
+/* Default Website Footer */
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 18px 0;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+.site-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-brand { font-weight: 700; color: var(--ink); }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-links a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-weight: 600;
+}
+.footer-links a:hover { color: var(--primary); text-decoration: underline; }
+@media (max-width: 680px) {
+  .site-footer { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
 }
 
 /* Cards */

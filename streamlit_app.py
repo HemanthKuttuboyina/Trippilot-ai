@@ -55,3 +55,12 @@ page = st.navigation(
 )
 
 page.run()
+
+st.divider()
+with st.container(horizontal=True, vertical_alignment="center"):
+    st.caption("© 2026 TripPilot AI")
+    st.link_button("GitHub", "https://github.com/HemanthKuttuboyina/Trippilot-ai", icon=":material/code:")
+    st.link_button("Live App", "https://trippilot-ai.vercel.app/", icon=":material/public:")
+    st.link_button("Privacy Policy", "https://trippilot-ai.vercel.app/privacy", icon=":material/policy:")
+    st.link_button("API Docs", "https://trippilot-ai.vercel.app/docs", icon=":material/api:")
+    st.link_button("PWABuilder", "https://www.pwabuilder.com/", icon=":material/android:")

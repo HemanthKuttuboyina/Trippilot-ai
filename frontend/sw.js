@@ -1,4 +1,4 @@
-const CACHE_NAME = "trippilot-ai-v11";
+const CACHE_NAME = "trippilot-ai-v12";
 const APP_SHELL = [
   "/",
   "/static/css/styles.css",
