@@ -1,5 +1,1 @@
-{
-  "rewrites": [
-    { "source": "/privacy", "destination": "/frontend/privacy-policy.html" }
-  ]
-}
+{}
