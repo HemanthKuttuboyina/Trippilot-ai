@@ -851,8 +851,39 @@ function savePreferredAdvs(list) {
   catch {}
 }
 
+function loadAuthUser() {
+  try { return JSON.parse(localStorage.getItem("tp_auth_user") || "null"); }
+  catch { return null; }
+}
+function saveAuthUser(u) {
+  try {
+    if (u) localStorage.setItem("tp_auth_user", JSON.stringify(u));
+    else localStorage.removeItem("tp_auth_user");
+  } catch {}
+}
+function loadAuthUsersDb() {
+  try { return JSON.parse(localStorage.getItem("tp_auth_users_db") || "{}"); }
+  catch { return {}; }
+}
+function saveAuthUsersDb(db) {
+  try { localStorage.setItem("tp_auth_users_db", JSON.stringify(db)); }
+  catch {}
+}
+async function hashPassword(pw) {
+  try {
+    const data = new TextEncoder().encode("trippilot:" + pw);
+    const buf = await crypto.subtle.digest("SHA-256", data);
+    return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+  } catch {
+    return btoa(pw);
+  }
+}
+
 const state = {
   view: "home", // home | create | adventure | trip
+  authUser: loadAuthUser(),
+  authModalOpen: false,
+  authTab: "signin", // signin | signup
   advBudget: 500,
   advCurrency: "EUR",
   advFilter: "all", // all | affordable | preferred
@@ -1895,13 +1926,52 @@ function renderAdventurePlanner() {
   `;
 }
 
+function renderAuthModal() {
+  if (!state.authModalOpen) return "";
+  const isSignup = state.authTab === "signup";
+  return `
+    <div class="modal-backdrop" id="auth-modal-backdrop">
+      <div class="modal-box" style="max-width:440px;" role="dialog" aria-modal="true" aria-label="Sign in to TripPilot AI">
+        <button type="button" class="modal-close" id="btn-close-auth">✕</button>
+        <h2 style="margin:0 0 6px;">${state.authUser ? "Your Account" : isSignup ? "Create Account" : "Sign in"}</h2>
+        <p style="margin:0 0 16px;font-size:0.86rem;color:#64748b;">
+          ${state.authUser ? `Signed in as <strong>${state.authUser.name}</strong> (${state.authUser.email}).` : "Optional — save your trips & preferred adventures on this device."}
+        </p>
+
+        ${
+          state.authUser
+            ? `<button type="button" class="btn btn-outline" id="btn-auth-logout" style="width:100%;">Sign out</button>`
+            : `<div class="segmented" style="width:100%;margin-bottom:14px;">
+                <button type="button" class="seg-btn ${!isSignup ? "active" : ""}" data-auth-tab="signin" style="flex:1;">Sign in</button>
+                <button type="button" class="seg-btn ${isSignup ? "active" : ""}" data-auth-tab="signup" style="flex:1;">Create account</button>
+              </div>
+              <form id="form-auth">
+                ${isSignup ? `<div class="field"><label>Full name</label><input class="input" id="auth-name" placeholder="Your name" required /></div>` : ""}
+                <div class="field"><label>Email</label><input class="input" type="email" id="auth-email" placeholder="you@example.com" required /></div>
+                <div class="field"><label>Password</label><input class="input" type="password" id="auth-password" minlength="4" placeholder="Enter password" required /></div>
+                <button type="submit" class="btn btn-primary" style="width:100%;">${isSignup ? "Create account" : "Sign in"}</button>
+              </form>
+              <button type="button" class="btn btn-ghost" id="btn-auth-guest" style="width:100%;margin-top:8px;">Continue as guest</button>`
+        }
+      </div>
+    </div>
+  `;
+}
+
+function updateAuthButton() {
+  const btn = document.getElementById("btn-auth-open");
+  if (!btn) return;
+  btn.textContent = state.authUser ? state.authUser.name.split(" ")[0] : "Sign in";
+}
+
 function render() {
   const root = document.getElementById("main-content");
   if (!root) return;
-  if (state.view === "home") root.innerHTML = renderHome();
-  else if (state.view === "create") root.innerHTML = renderPlanTrip();
-  else if (state.view === "adventure") root.innerHTML = renderAdventurePlanner();
-  else root.innerHTML = renderTrip() + renderStopDetailModal();
+  if (state.view === "home") root.innerHTML = renderHome() + renderAuthModal();
+  else if (state.view === "create") root.innerHTML = renderPlanTrip() + renderAuthModal();
+  else if (state.view === "adventure") root.innerHTML = renderAdventurePlanner() + renderAuthModal();
+  else root.innerHTML = renderTrip() + renderStopDetailModal() + renderAuthModal();
+  updateAuthButton();
   bindEvents();
 
   if (state.view === "trip" && state.tripSubtab === "route" && state.currentTrip) {
@@ -1910,6 +1980,62 @@ function render() {
 }
 
 function bindEvents() {
+  // Auth Modal
+  document.getElementById("btn-close-auth")?.addEventListener("click", () => {
+    state.authModalOpen = false;
+    render();
+  });
+  document.getElementById("auth-modal-backdrop")?.addEventListener("click", (e) => {
+    if (e.target.id === "auth-modal-backdrop") {
+      state.authModalOpen = false;
+      render();
+    }
+  });
+  document.getElementById("btn-auth-guest")?.addEventListener("click", () => {
+    state.authModalOpen = false;
+    toast("Continuing as guest");
+    render();
+  });
+  document.querySelectorAll("[data-auth-tab]").forEach((b) =>
+    b.addEventListener("click", () => {
+      state.authTab = b.dataset.authTab;
+      render();
+    })
+  );
+  document.getElementById("btn-auth-logout")?.addEventListener("click", () => {
+    state.authUser = null;
+    saveAuthUser(null);
+    state.authModalOpen = false;
+    toast("Signed out");
+    render();
+  });
+  document.getElementById("form-auth")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const email = (document.getElementById("auth-email")?.value || "").trim().toLowerCase();
+    const password = document.getElementById("auth-password")?.value || "";
+    const db = loadAuthUsersDb();
+    const pwHash = await hashPassword(password);
+    if (state.authTab === "signup") {
+      const name = (document.getElementById("auth-name")?.value || "").trim() || email.split("@")[0];
+      if (db[email]) return toast("Account already exists — try Sign in");
+      db[email] = { name, email, pwHash };
+      saveAuthUsersDb(db);
+      state.authUser = { name, email };
+      saveAuthUser(state.authUser);
+      state.authModalOpen = false;
+      toast(`Welcome, ${name}!`);
+      render();
+    } else {
+      const rec = db[email];
+      if (!rec || rec.pwHash !== pwHash) return toast("Invalid email or password");
+      state.authUser = { name: rec.name, email: rec.email };
+      saveAuthUser(state.authUser);
+      state.authModalOpen = false;
+      toast(`Welcome back, ${rec.name}!`);
+      render();
+    }
+  });
+
   // Adventure Planner
   document.getElementById("adv-search-input")?.addEventListener("input", (e) => {
     state.advSearch = e.target.value;
@@ -2335,6 +2461,10 @@ window.addEventListener("beforeinstallprompt", (e) => {
 
 function init() {
   document.querySelectorAll("[data-nav]").forEach((b) => b.addEventListener("click", () => navigate(b.dataset.nav)));
+  document.getElementById("btn-auth-open")?.addEventListener("click", () => {
+    state.authModalOpen = true;
+    render();
+  });
 
   // Install mobile app button
   document.getElementById("btn-install-app")?.addEventListener("click", async () => {
