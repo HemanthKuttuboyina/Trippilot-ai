@@ -3,39 +3,131 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d7a5f" />
   <title>Privacy Policy — TripPilot AI</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; color: #0f172a; background: #f5f6f4; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; }
-    h1 { margin-top: 0; color: #0d7a5f; }
-    h2 { margin-top: 24px; font-size: 1.1rem; }
-    a { color: #0d7a5f; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.65;
+      color: #0f172a;
+      background: #f5f6f4;
+    }
+    .topbar {
+      background: #0d7a5f;
+      color: #fff;
+      padding: 16px 20px;
+    }
+    .topbar-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand { font-weight: 800; font-size: 1.1rem; color: #fff; text-decoration: none; }
+    .container { max-width: 800px; margin: 28px auto; padding: 0 20px 48px; }
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    h1 { margin: 0 0 6px; color: #0d7a5f; font-size: 1.9rem; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 22px; }
+    h2 { margin-top: 26px; margin-bottom: 8px; font-size: 1.12rem; color: #0f172a; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    a { color: #0d7a5f; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .note {
+      background: #e6f4ef;
+      border: 1px solid #bbf7d0;
+      color: #065f46;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 20px;
+      font-size: 0.92rem;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.84rem;
+      margin-top: 24px;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Privacy Policy — TripPilot AI</h1>
-    <p><strong>Effective Date:</strong> December 28, 2026</p>
-    <p>TripPilot AI helps travellers plan itineraries, compare travel options, and explore adventure activities. Your privacy matters to us.</p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">TripPilot AI</a>
+      <a href="/" style="color:#d1fae5;font-size:0.9rem;">← Back to app</a>
+    </div>
+  </header>
 
-    <h2>1. Information We Collect</h2>
-    <ul>
-      <li><strong>Trip inputs:</strong> Destinations, dates, budgets, flights, and custom stops you choose to enter are processed to generate your itinerary.</li>
-      <li><strong>Optional location access:</strong> If you grant GPS permission, your coordinates are used only to suggest nearby places and starting points. We do not store continuous location history.</li>
-      <li><strong>Local preferences:</strong> Preferred adventures and app cache are stored locally on your device using browser storage.</li>
-    </ul>
+  <main class="container">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta"><strong>App:</strong> TripPilot AI &nbsp;·&nbsp; <strong>Effective Date:</strong> December 30, 2026 &nbsp;·&nbsp; <strong>Version:</strong> 1.0</div>
 
-    <h2>2. Third-Party Services</h2>
-    <p>TripPilot AI may request public travel data from:</p>
-    <ul>
-      <li><strong>OpenStreetMap / Nominatim</strong> for maps and place search.</li>
-      <li><strong>Open-Meteo</strong> for weather forecasts.</li>
-    </ul>
+      <p>TripPilot AI helps travellers plan itineraries across countries, compare travel options, and explore adventure activities. This Privacy Policy explains how information is handled when you use our website, Progressive Web App (PWA), or Android app.</p>
 
-    <h2>3. Data Retention & Deletion</h2>
-    <p>You can clear saved local preferences anytime from your browser or device app settings, and remove trips inside the app. Replace this contact email before Play Store submission: <strong>privacy@yourdomain.com</strong>.</p>
+      <h2>1. Information You Provide</h2>
+      <ul>
+        <li><strong>Trip planning inputs:</strong> Destinations, dates, trip lengths, budgets, flights, and custom stops you enter are used strictly to generate and display your itinerary.</li>
+        <li><strong>No mandatory account:</strong> You can plan trips without creating an account or submitting sensitive personal credentials.</li>
+      </ul>
 
-    <p style="margin-top:24px;"><a href="/">← Back to TripPilot AI</a></p>
-  </div>
+      <h2>2. Optional Location Access</h2>
+      <ul>
+        <li>If you grant device/browser GPS permission, your coordinates are used only to detect your starting city or suggest nearby places.</li>
+        <li>TripPilot AI does <strong>not</strong> track continuous background location history or sell location data.</li>
+        <li>You can deny or revoke location permission at any time in your device or browser settings.</li>
+      </ul>
+
+      <h2>3. Local Storage on Your Device</h2>
+      <p>Preferences such as your saved/preferred adventures and offline app cache are stored locally on your device using standard browser storage (<code>localStorage</code> and Service Worker cache).</p>
+
+      <h2>4. Third-Party Services</h2>
+      <p>To display maps, search places, and fetch forecasts, TripPilot AI may send non-personal query requests (such as a city name or coordinates) to:</p>
+      <ul>
+        <li><strong>OpenStreetMap &amp; Nominatim</strong> — interactive map tiles and place geocoding.</li>
+        <li><strong>Open-Meteo</strong> — weather forecast data.</li>
+      </ul>
+      <p>Each third-party service operates under its own privacy policy.</p>
+
+      <h2>5. Data Sharing &amp; Advertising</h2>
+      <ul>
+        <li>We do <strong>not</strong> sell, rent, or trade your personal data.</li>
+        <li>We do <strong>not</strong> include third-party advertising trackers.</li>
+      </ul>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>You can delete custom stops, flights, or trips directly inside the app. You can clear all locally stored preferences and cached data at any time through your browser or Android app storage settings (<em>Settings → Apps → TripPilot AI → Storage → Clear data</em>).</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>TripPilot AI is a general-audience travel planning tool and does not knowingly collect personal information from children under 13.</p>
+
+      <h2>8. Policy Updates</h2>
+      <p>If we update this Privacy Policy, the revised version and effective date will be posted on this page.</p>
+
+      <h2>9. Contact</h2>
+      <p>For privacy questions, feedback, or data requests, please open an issue on our official repository:<br/>
+        <a href="https://github.com/HemanthKuttuboyina/Trippilot-ai/issues" target="_blank" rel="noopener">github.com/HemanthKuttuboyina/Trippilot-ai/issues</a>
+      </p>
+
+      <div class="note">
+        <strong>Note on travel estimates:</strong> Attraction schedules, crowds, transport durations, and adventure/career cost ranges shown in TripPilot AI are illustrative planning estimates and not live booking confirmations.
+      </div>
+    </div>
+
+    <footer>
+      © 2026 TripPilot AI &nbsp;·&nbsp; <a href="/">Home</a> &nbsp;·&nbsp; <a href="/docs">API Docs</a> &nbsp;·&nbsp; <a href="https://github.com/HemanthKuttuboyina/Trippilot-ai" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+  </main>
 </body>
 </html>
