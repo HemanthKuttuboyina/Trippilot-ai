@@ -1,0 +1,35 @@
+from __future__ import annotations
+
+"""All 28 States of India with main hub/capital coordinates for smart route ordering."""
+
+INDIA_STATES: list[dict] = [
+    {"state": "Delhi", "city": "New Delhi", "region": "North", "lat": 28.6139, "lon": 77.2090, "highlight": "India Gate, Red Fort & Qutub Minar"},
+    {"state": "Himachal Pradesh", "city": "Shimla", "region": "North", "lat": 31.1048, "lon": 77.1734, "highlight": "Ridge, colonial hills & alpine views"},
+    {"state": "Uttarakhand", "city": "Dehradun", "region": "North", "lat": 30.3165, "lon": 78.0322, "highlight": "Rishikesh, Mussoorie & Himalayan foothills"},
+    {"state": "Punjab", "city": "Amritsar", "region": "North", "lat": 31.6340, "lon": 74.8723, "highlight": "Golden Temple & vibrant Punjabi food"},
+    {"state": "Haryana", "city": "Chandigarh", "region": "North", "lat": 30.7333, "lon": 76.7794, "highlight": "Rock Garden, Sukhna Lake & planned avenues"},
+    {"state": "Rajasthan", "city": "Jaipur", "region": "West", "lat": 26.9124, "lon": 75.7873, "highlight": "Hawa Mahal, Amber Fort & Pink City"},
+    {"state": "Uttar Pradesh", "city": "Agra", "region": "North", "lat": 27.1767, "lon": 78.0081, "highlight": "Taj Mahal, Agra Fort & Varanasi"},
+    {"state": "Gujarat", "city": "Ahmedabad", "region": "West", "lat": 23.0225, "lon": 72.5714, "highlight": "Sabarmati Riverfront, stepwells & Rann of Kutch"},
+    {"state": "Madhya Pradesh", "city": "Bhopal", "region": "Central", "lat": 23.2599, "lon": 77.4126, "highlight": "Lakes, Sanchi Stupa & Khajuraho"},
+    {"state": "Maharashtra", "city": "Mumbai", "region": "West", "lat": 19.0760, "lon": 72.8777, "highlight": "Gateway of India, Marine Drive & Elephanta"},
+    {"state": "Goa", "city": "Panaji", "region": "West", "lat": 15.4909, "lon": 73.8278, "highlight": "Beaches, Old Goa churches & coastal cafés"},
+    {"state": "Karnataka", "city": "Bengaluru", "region": "South", "lat": 12.9716, "lon": 77.5946, "highlight": "Gardens, Mysuru Palace & Hampi ruins"},
+    {"state": "Kerala", "city": "Kochi", "region": "South", "lat": 9.9312, "lon": 76.2673, "highlight": "Backwaters, Munnar tea hills & Fort Kochi"},
+    {"state": "Tamil Nadu", "city": "Chennai", "region": "South", "lat": 13.0827, "lon": 80.2707, "highlight": "Marina Beach, Mahabalipuram & Madurai"},
+    {"state": "Andhra Pradesh", "city": "Visakhapatnam", "region": "South", "lat": 17.6868, "lon": 83.2185, "highlight": "RK Beach, Araku Valley & Tirupati"},
+    {"state": "Telangana", "city": "Hyderabad", "region": "South", "lat": 17.3850, "lon": 78.4867, "highlight": "Charminar, Golconda Fort & biryani trail"},
+    {"state": "Chhattisgarh", "city": "Raipur", "region": "Central", "lat": 21.2514, "lon": 81.6296, "highlight": "Chitrakote Falls & tribal heritage"},
+    {"state": "Odisha", "city": "Bhubaneswar", "region": "East", "lat": 20.2961, "lon": 85.8245, "highlight": "Konark Sun Temple, Puri beach & Chilika"},
+    {"state": "Jharkhand", "city": "Ranchi", "region": "East", "lat": 23.3441, "lon": 85.3096, "highlight": "Hundru Falls & lush plateau hills"},
+    {"state": "Bihar", "city": "Patna", "region": "East", "lat": 25.5941, "lon": 85.1376, "highlight": "Bodh Gaya, Nalanda ruins & Ganga ghats"},
+    {"state": "West Bengal", "city": "Kolkata", "region": "East", "lat": 22.5726, "lon": 88.3639, "highlight": "Victoria Memorial, Howrah Bridge & Darjeeling"},
+    {"state": "Sikkim", "city": "Gangtok", "region": "Northeast", "lat": 27.3389, "lon": 88.6065, "highlight": "Kanchenjunga views, monasteries & Tsomgo Lake"},
+    {"state": "Assam", "city": "Guwahati", "region": "Northeast", "lat": 26.1445, "lon": 91.7362, "highlight": "Kaziranga rhinos, Brahmaputra & tea estates"},
+    {"state": "Arunachal Pradesh", "city": "Itanagar", "region": "Northeast", "lat": 27.0844, "lon": 93.6053, "highlight": "Tawang Monastery & eastern Himalayas"},
+    {"state": "Nagaland", "city": "Kohima", "region": "Northeast", "lat": 25.6751, "lon": 94.1086, "highlight": "Dzukou Valley & Naga cultural heritage"},
+    {"state": "Manipur", "city": "Imphal", "region": "Northeast", "lat": 24.8170, "lon": 93.9368, "highlight": "Loktak floating lake & Kangla Fort"},
+    {"state": "Mizoram", "city": "Aizawl", "region": "Northeast", "lat": 23.7271, "lon": 92.7176, "highlight": "Misty ridges & scenic hill viewpoints"},
+    {"state": "Tripura", "city": "Agartala", "region": "Northeast", "lat": 23.8315, "lon": 91.2868, "highlight": "Ujjayanta Palace & Neermahal water palace"},
+    {"state": "Meghalaya", "city": "Shillong", "region": "Northeast", "lat": 25.5788, "lon": 91.8933, "highlight": "Cherrapunji living root bridges & waterfalls"},
+]

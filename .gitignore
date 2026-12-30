@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.keystore
+*.jks
+*.aab
+*.apk
+node_modules/

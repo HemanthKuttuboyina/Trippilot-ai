@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TripPilot AI</string>
+    <!-- Update this to your live HTTPS backend URL when deployed (e.g. https://trippilot-ai.onrender.com) -->
+    <string name="start_url">http://192.168.1.27:8000/</string>
+</resources>

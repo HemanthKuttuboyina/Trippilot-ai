@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#0d7a5f"
+backgroundColor = "#f5f6f4"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+borderColor = "#e2e8f0"
+linkColor = "#0d7a5f"
+baseRadius = "10px"
+buttonRadius = "10px"
+paddingTop = "1rem"
+paddingBottom = "2rem"
+
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false

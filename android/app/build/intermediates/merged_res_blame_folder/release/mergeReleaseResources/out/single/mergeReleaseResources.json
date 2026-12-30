@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.trippilot.ai.app-release-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.trippilot.ai.app-main-5:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.trippilot.ai.app-release-4:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.trippilot.ai.app-main-5:/mipmap-xxhdpi/ic_launcher.png"
+    }
+]

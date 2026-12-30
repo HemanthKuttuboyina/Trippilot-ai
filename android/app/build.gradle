@@ -1,0 +1,47 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.trippilot.ai"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.trippilot.ai"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    signingConfigs {
+        release {
+            def ksFile = file("../trippilot-upload.jks")
+            if (ksFile.exists()) {
+                storeFile ksFile
+                storePassword System.getenv("TP_KS_PASS") ?: "TripPilot2026!"
+                keyAlias "trippilot"
+                keyPassword System.getenv("TP_KEY_PASS") ?: "TripPilot2026!"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.22"))
+    implementation "androidx.appcompat:appcompat:1.7.0"
+    implementation "androidx.webkit:webkit:1.11.0"
+}

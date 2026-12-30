@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TripPilot AI</string>
+    <string name="start_url">http://192.168.1.27:8000/</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#0d7a5f</item>
+        <item name="colorPrimaryDark">#0b3c32</item>
+        <item name="colorAccent">#0d7a5f</item>
+        <item name="android:statusBarColor">#0b3c32</item>
+    </style>
+</resources>
