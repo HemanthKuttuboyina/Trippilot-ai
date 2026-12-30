@@ -1,0 +1,20 @@
+App name: TripPilot AI
+Short description: Plan any country for days, months or years with maps, flights & 56+ adventures.
+
+Full description:
+TripPilot AI is your simple, flexible travel and adventure planner for trips of any length — from a single day to months or years — across any country in the world.
+
+Whether you want to explore every state in India, travel across Japan by train, drive coast-to-coast in the USA, or build a custom multi-city trip with flights, TripPilot AI organizes your stops into a smart, easy-to-follow route.
+
+KEY FEATURES:
+• Plan Any Country & Any Duration — Choose days, months, or years and get an instant recommended full-trip duration.
+• Smart Ordered Routes — Automatically orders stops to reduce backtracking, starting from the city you choose.
+• Interactive Route Map — View numbered stops and connected route lines across your entire journey.
+• Detailed Stop Guides — Tap any stop to see recommended days, time to spend per day, when to leave, travel time to the next destination, live weather, and each day's plan.
+• Flexible Travel Options & Backups — Compare flights, trains, cars, motorcycles, cycling, and walking, plus practical backup advice when bus or train routes are unavailable.
+• 56+ Worldwide Adventures — Search skydiving, paragliding, surfing, skiing, scuba diving, climbing, rafting, and more. Enter your budget in 10 currencies to compare try, learn, and master costs, best learning destinations, certification paths, and career options.
+• Custom Flights & Stops — Add or remove your own flights and activities, adjust days at any stop, mark completed places, and save your preferred adventures.
+
+Start planning smarter with TripPilot AI.
+
+Note: Attraction schedules, crowd estimates, transport durations, and adventure or career cost ranges shown in the app are illustrative planning estimates and not live booking confirmations.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">TripPilot AI</string>
-    <string name="start_url">http://192.168.1.27:8000/</string>
+    <string name="start_url">https://trippilot-ai-bice.vercel.app/</string>
     <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="colorPrimary">#0d7a5f</item>
         <item name="colorPrimaryDark">#0b3c32</item>
